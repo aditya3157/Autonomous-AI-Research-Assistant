@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
+python-dotenv
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+langchain-google-genai
+tavily-python
+arxiv
+sentence-transformers
+torch
+pgvector
+numpy
+pytest
